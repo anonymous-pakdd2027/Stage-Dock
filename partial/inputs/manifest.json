@@ -1,0 +1,107 @@
+{
+  "structures_per_target": 32,
+  "ligands_per_target": 300,
+  "selection": "evenly spaced indices spanning the full input list",
+  "full_inputs_mb": 1072,
+  "full_inputs_files": 125066,
+  "targets": {
+    "bclxl": {
+      "ligand_source": "ZINC20",
+      "structures_included": 32,
+      "structures_in_full_ensemble": 53,
+      "ligands_included": 300,
+      "ligand_library": 24674
+    },
+    "keap1": {
+      "ligand_source": "ZINC20",
+      "structures_included": 32,
+      "structures_in_full_ensemble": 63,
+      "ligands_included": 300,
+      "ligand_library": 6000
+    },
+    "mcl1": {
+      "ligand_source": "ZINC20",
+      "structures_included": 32,
+      "structures_in_full_ensemble": 73,
+      "ligands_included": 300,
+      "ligand_library": 24674
+    },
+    "mdm2": {
+      "ligand_source": "ZINC20",
+      "structures_included": 32,
+      "structures_in_full_ensemble": 79,
+      "ligands_included": 300,
+      "ligand_library": 6000
+    },
+    "inha": {
+      "ligand_source": "ChEMBL",
+      "structures_included": 32,
+      "structures_in_full_ensemble": 91,
+      "ligands_included": 300,
+      "ligand_library": 8007
+    },
+    "tp53": {
+      "ligand_source": "ZINC20",
+      "structures_included": 32,
+      "structures_in_full_ensemble": 180,
+      "ligands_included": 300,
+      "ligand_library": 6000
+    },
+    "bcl6": {
+      "ligand_source": "ZINC20",
+      "structures_included": 32,
+      "structures_in_full_ensemble": 208,
+      "ligands_included": 300,
+      "ligand_library": 6000
+    },
+    "mk14": {
+      "ligand_source": "DUD-E",
+      "structures_included": 32,
+      "structures_in_full_ensemble": 241,
+      "ligands_included": 300,
+      "ligand_library": 7997
+    },
+    "esr1": {
+      "ligand_source": "LIT-PCBA",
+      "structures_included": 32,
+      "structures_in_full_ensemble": 293,
+      "ligands_included": 300,
+      "ligand_library": 3866
+    },
+    "hs90a": {
+      "ligand_source": "DUD-E",
+      "structures_included": 32,
+      "structures_in_full_ensemble": 320,
+      "ligands_included": 300,
+      "ligand_library": 4935
+    },
+    "bace1": {
+      "ligand_source": "ZINC20",
+      "structures_included": 32,
+      "structures_in_full_ensemble": 374,
+      "ligands_included": 300,
+      "ligand_library": 6000
+    },
+    "kras": {
+      "ligand_source": "ZINC20",
+      "structures_included": 32,
+      "structures_in_full_ensemble": 384,
+      "ligands_included": 300,
+      "ligand_library": 6000
+    },
+    "brd4": {
+      "ligand_source": "ZINC20",
+      "structures_included": 32,
+      "structures_in_full_ensemble": 458,
+      "ligands_included": 300,
+      "ligand_library": 6000
+    },
+    "ywhas": {
+      "ligand_source": "ZINC20",
+      "structures_included": 32,
+      "structures_in_full_ensemble": 495,
+      "ligands_included": 300,
+      "ligand_library": 6000
+    }
+  }
+}

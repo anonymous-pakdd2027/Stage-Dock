@@ -1,0 +1,6 @@
+middle_stage_rule,setting,dockings_per_ligand,recall,spearman_rho,kendall_tau,computation_time_h
+SH,adopted,7.10,0.9810,0.9889,0.9644,11.3
+RWS,,6.63,0.9648,0.9753,0.9523,11.4
+BatchRacing,,7.71,0.8814,0.8708,0.7228,12.2
+SR,,7.83,0.9626,0.9705,0.9041,11.3
+Hyperband,,13.89,0.9725,0.9820,0.9258,19.2

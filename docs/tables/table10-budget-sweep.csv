@@ -1,0 +1,22 @@
+method,setting,recall,dockings_per_ligand,computation_time_h,note
+SR,b = 5,0.8787,4.92,9.70,
+SR,b = 5.5,0.9189,5.38,10.02,
+SR,b = 6,0.9370,5.82,10.22,
+SR,b = 7,0.9465,6.64,10.66,
+SR,b = 8,0.9648,7.53,11.10,Table 1
+SR,b = 9,0.9675,8.41,11.65,
+SR,b = 10,0.9691,9.27,12.09,
+SH,b = 6,0.9066,5.32,9.02,
+SH,b = 7,0.9117,6.10,9.40,
+SH,b = 8,0.9465,7.09,9.99,Table 1
+SH,b = 9,0.9507,7.76,10.33,
+SH,b = 10,0.9522,8.16,10.53,
+SH,b = 11,0.9531,9.34,11.18,
+Hyperband,"1 bracket, eta = 2",0.9292,5.72,11.14,
+Hyperband,"1 bracket, eta = 3",0.9262,5.21,8.45,Table 1
+Hyperband,"1 bracket, eta = 4",0.9163,4.97,7.51,
+Hyperband,"2 brackets, eta = 2",0.9714,14.67,23.36,Table 1
+Hyperband,"2 brackets, eta = 3",0.9638,13.20,17.98,
+Hyperband,"2 brackets, eta = 4",0.9618,12.43,15.84,
+Hyperband,"2 brackets, eta = 5",0.9539,11.78,14.73,
+Hyperband,"2 brackets, eta = 6",0.9452,11.61,14.07,

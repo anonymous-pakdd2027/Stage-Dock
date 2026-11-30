@@ -1,0 +1,4 @@
+# Development extras: only the test runner. The library itself needs nothing beyond
+# requirements.txt, and `python tests/test_stagedock.py` runs the tests without pytest.
+-r requirements.txt
+pytest>=7.0

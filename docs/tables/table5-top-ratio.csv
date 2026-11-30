@@ -1,0 +1,29 @@
+method,setting,top_ratio_x_pct,recall,dockings_per_ligand
+Stage-Dock,c = 0.94,0.5,0.9896,5.94
+Stage-Dock,c = 0.94,1,0.9810,7.10
+Stage-Dock,c = 0.94,2,0.9668,8.71
+Stage-Dock,c = 0.94,3,0.9512,10.42
+Stage-Dock,c = 0.95,0.5,0.9925,6.07
+Stage-Dock,c = 0.95,1,0.9868,7.67
+Stage-Dock,c = 0.95,2,0.9729,10.11
+Stage-Dock,c = 0.95,3,0.9599,12.71
+SR,b = 8,0.5,0.9714,7.53
+SR,b = 8,1,0.9648,7.53
+SR,b = 8,2,0.9457,7.53
+SR,b = 8,3,0.9237,7.53
+Hyperband,1 bracket,0.5,0.9569,4.42
+Hyperband,1 bracket,1,0.9262,5.21
+Hyperband,1 bracket,2,0.8911,7.19
+Hyperband,1 bracket,3,0.8577,9.28
+Hyperband,2 brackets,0.5,0.9876,13.48
+Hyperband,2 brackets,1,0.9714,14.67
+Hyperband,2 brackets,2,0.9485,18.03
+Hyperband,2 brackets,3,0.9188,21.81
+SH,b = 8,0.5,0.9500,6.68
+SH,b = 8,1,0.9465,7.09
+SH,b = 8,2,0.9305,7.15
+SH,b = 8,3,0.9093,7.34
+LUCB,b = 8,0.5,0.9265,7.45
+LUCB,b = 8,1,0.9262,7.51
+LUCB,b = 8,2,0.9223,7.62
+LUCB,b = 8,3,0.9208,7.72

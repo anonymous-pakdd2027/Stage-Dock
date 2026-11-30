@@ -1,0 +1,5 @@
+one_more_view,adaptive_cap,label,dockings_per_ligand,recall,spearman_rho,kendall_tau,final_cut_loss,computation_time_h
+w/,w/,Stage-Dock,7.10,0.9810,0.9889,0.9644,0.09,11.3
+w/,w/o,,5.43,0.9448,0.9749,0.9061,3.40,11.9
+w/o,w/,,6.23,0.9559,0.9640,0.9206,0.10,10.6
+w/o,w/o,SH only,4.44,0.9205,0.9092,0.8892,3.29,10.2

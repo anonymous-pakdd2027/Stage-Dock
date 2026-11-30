@@ -1,0 +1,4 @@
+comparison,batch_size_first,batch_size_second,mean_abs_score_difference,max_abs_score_difference,spearman_rho,top10_overlap_count
+A vs. B,256,256,0.270,1.654,0.879,7
+A vs. C,256,16,0.296,1.879,0.862,6
+B vs. C,256,16,0.282,1.440,0.871,7

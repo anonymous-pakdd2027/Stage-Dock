@@ -1,0 +1,4 @@
+# CPU-only: this release runs on a pre-computed score matrix and calls no docking engine.
+numpy>=1.23
+pandas>=1.5
+scipy>=1.9
